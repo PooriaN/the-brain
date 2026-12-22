@@ -43,22 +43,7 @@ The shape to notice is that **everything that changes knowledge ends at the gate
 
 ## 3. The knowledge model
 
-```mermaid
-flowchart BT
-  source["Source: the original bytes and their fingerprint"]
-  passage["Passage: a numbered piece of one source"]
-  statement["Statement: who said what, when"]
-  record["Record: a decision, risk, assumption..."]
-  concept["Concept: terms, spaces, subjects"]
-  view["View: page, map, wiki, answer"]
-  passage -- "is part of" --> source
-  statement -- "quotes" --> passage
-  record -- "cites" --> passage
-  record -- "linked to" --> record
-  record -- "uses" --> concept
-  view -- "is built from" --> record
-  view -- "links to" --> passage
-```
+![The knowledge model: statements quote passages, records cite passages and link to each other, views are built from records, and passages belong to a source.](images/knowledge-model.svg)
 
 ### Sources and passages
 
@@ -125,18 +110,7 @@ This is what lets the system answer "what is affected if this changes?".
 
 ## 4. Getting knowledge in
 
-```mermaid
-flowchart LR
-  A["Item arrives"] --> B{"Guard"}
-  B -- "secret found" --> C["Blank it out, and note it"]
-  B -- "does not belong" --> H["Hold for a person"]
-  B -- "fine" --> D["Label speakers"]
-  C --> D
-  D --> E["Seal, if sensitive"]
-  E --> F["Cut into passages"]
-  F --> G["Gatekeeper saves it as a source"]
-  G --> I["AI helpers draft records from it"]
-```
+![Intake: an item arrives, the guard blanks out secrets or holds what does not belong, speakers are labelled, it is sealed if sensitive, cut into passages and saved, and AI helpers draft records from it.](images/intake-flow.svg)
 
 - **Conversations** with one AI assistant (Claude Code) are captured automatically when a session ends, and take the whole route above. *Built.*
 - **Files** are added by hand. Markdown, text, Word, Excel and CSV work out of the box; PDF, PowerPoint and HTML need an optional converter. They do not yet pass the guard or get sealed automatically. *Built.*
@@ -152,24 +126,7 @@ Two rules apply to all of them:
 
 *Built.* This is the heart of the design. A client, whether a person, a tool or an AI helper, submits a **change**: a name for the change, the version of the store it was based on, a summary, and the operations.
 
-```mermaid
-sequenceDiagram
-  participant C as Client or AI helper
-  participant W as Gatekeeper
-  participant S as Canonical store
-  C->>S: Read at version 41
-  C->>W: Submit a change, based on version 41
-  W->>W: Is this version still current?
-  W->>W: Are the fields complete? Do the passages and links exist?
-  W->>W: Is each quote really in its passage?
-  W->>W: May this actor do this?
-  alt any check fails
-    W-->>C: Refused, with the reasons
-  else all checks pass
-    W->>S: Save the content and change record as version 42
-    W-->>C: Receipt
-  end
-```
+![How a change is made: a client reads version 41 and submits a change based on it. The gatekeeper checks version, fields, passages, links, quotes and permission, then either refuses with reasons or saves version 42 and returns a receipt.](images/change-flow.svg)
 
 What this guarantees:
 
@@ -249,12 +206,7 @@ The first exam showed a real weakness here. When the right passage was missing f
 
 *Designed.* The one rule is that **nothing is more visible than the sources it was built from**.
 
-```mermaid
-flowchart LR
-  L["Leadership minutes: leadership only"] --> S["Summary: why the price changed"]
-  W["Product page: everyone"] --> S
-  S --> R["Visible to leadership only"]
-```
+![A summary built from leadership-only minutes and a public product page is visible to leadership only.](images/visibility.svg)
 
 - Everything is private unless shared.
 - A right is given on a space and applies to what is inside it: read, propose, approve or manage.
@@ -280,15 +232,7 @@ The limits: only sources sealed on arrival can be erased this way, and a quote a
 - **Spaces own knowledge, and nest.** The organisation, a department, a team, a bid. Each kind of space keeps the lists it needs: a sales team is not a software project.
 - **Subjects connect spaces.** A client, a product, a person or a topic belongs to no single team, and links every space that touches it.
 
-```mermaid
-flowchart TB
-  O["Organisation"] --> D1["Sales"]
-  O --> D2["Delivery"]
-  D1 --> T1["Bid: client portal"]
-  D2 --> T2["Project: client portal"]
-  T1 -.- C(("Subject: the client"))
-  T2 -.- C
-```
+![An organisation contains Sales and Delivery, each with its own work on the client portal. Both link to one shared subject, the client.](images/spaces-and-subjects.svg)
 
 Knowledge then moves in two directions:
 
@@ -313,24 +257,7 @@ It moves by **links, not copies**, so a fact lives in one place and is seen wher
 
 **The target:** an always-on copy that people and assistants can reach from anywhere, with laptops that keep working offline.
 
-```mermaid
-flowchart LR
-  subgraph Laptop
-    LC["Local copy"]
-    DR["Offline drafts"]
-  end
-  subgraph Hosted["Always-on copy"]
-    GW["Front desk: who are you, what may you see?"]
-    WR["Gatekeeper"]
-    ST[("Canonical store")]
-  end
-  BK[("Independent backup")]
-  AS["AI assistants, apps, control panel"] --> GW
-  GW --> WR --> ST
-  ST --> LC
-  DR -- "checked on reconnect" --> WR
-  ST --> BK
-```
+![The target deployment: assistants and apps reach a front desk, which passes to the gatekeeper and the canonical store. A laptop keeps a local copy and sends offline drafts to the gatekeeper on reconnect. An independent backup is taken from the store.](images/deployment.svg)
 
 - **Only one copy holds the pen.** Exactly one writer has authority at any time, and it can be handed over. That avoids two versions of the truth.
 - **Offline work becomes drafts.** They are checked when the laptop reconnects, and clashes go to a person.
@@ -349,9 +276,11 @@ The offline drafts and the handover exist in the code and are tested locally. Th
 - **Switching parts off.** Each part is removed in turn, to see what it is worth.
 - **No training for the test.** Changes are tuned on one set of questions and reported on another. A change that helps the exam, but has no reason to help real use, is rejected.
 
-What we know so far, from one exam and a follow-up analysis with a lot of noise:
+![Average score by type of question, The Brain against plain files. The Brain leads on dependencies and disagreeing sources, and trails on why questions and changed assumptions.](images/results-by-question-type.svg)
 
-- **Search by meaning** is the addition with the best evidence.
+The first exam was kind to plain files, and did not test The Brain at full strength; the [front page](../README.md#the-first-exam-in-full) explains why. What we know so far, with a lot of noise:
+
+- **Search by meaning** is the addition with the best evidence. The lead on disagreeing sources comes from it.
 - **Typed links** clearly help with "what depends on what".
 - **Records** have shown no clear overall gain on this exam, though they help with some kinds of question.
 - **The heavier search engine** ranked results worse than the simple one, and has to match it before it can be trusted.

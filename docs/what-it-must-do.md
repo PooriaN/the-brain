@@ -64,7 +64,7 @@ No numeric targets are set yet. They will come from the first real use.
 
 ## What is still open
 
-**The main assumption:** structure beats plain search once there is too much to read. It has not been shown yet; see [Where it stands](../README.md#where-it-stands).
+**The main assumption:** structure beats plain search once there is too much to read. The first exam points that way for some kinds of question, but could not settle it; see [Where it stands](../README.md#where-it-stands).
 
 **Open questions:**
 - Where should the always-on copy live?

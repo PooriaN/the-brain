@@ -115,7 +115,7 @@ If you agree with [what any good solution must satisfy](what-it-must-do.md), the
 
 - **What it does:** it sits a blind exam against simpler approaches. Failures are investigated, fixed and tested again. Cost is measured.
 - **The problem:** AI tools are claimed to be useful without evidence.
-- **The value:** you know whether it works. So far the answer is mixed; see [Where it stands](../README.md#where-it-stands).
+- **The value:** you know whether it works. So far it is strong on some kinds of question and weak on others; see [Where it stands](../README.md#where-it-stands).
 
 ## A day with The Brain
 

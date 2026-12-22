@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title>First full exam: average score by type of question, The Brain and plain files</title><rect width="1000" height="640" rx="16" fill="#0d1117"/>
+<text x="40" y="50" font-size="26" fill="#ece7dc" text-anchor="start" font-weight="600">Strong on tangled knowledge, weak on changed assumptions</text>
+<text x="40" y="80" font-size="17" fill="#9aa5b1" text-anchor="start" font-weight="400">Average score out of 10 by type of question, first full exam, 20 December 2026</text>
+<rect x="40" y="101" width="16" height="16" rx="3" fill="#199e70"/>
+<text x="64" y="115" font-size="17" fill="#ece7dc" text-anchor="start" font-weight="400">The Brain</text>
+<rect x="170" y="101" width="16" height="16" rx="3" fill="#3987e5"/>
+<text x="194" y="115" font-size="17" fill="#ece7dc" text-anchor="start" font-weight="400">Plain files with search</text>
+<path d="M330.0 140V566" stroke="#2b3644" stroke-width="1"/>
+<text x="330.0" y="590" font-size="15" fill="#9aa5b1" text-anchor="middle" font-weight="400">0</text>
+<path d="M444.0 140V566" stroke="#2b3644" stroke-width="1"/>
+<text x="444.0" y="590" font-size="15" fill="#9aa5b1" text-anchor="middle" font-weight="400">2</text>
+<path d="M558.0 140V566" stroke="#2b3644" stroke-width="1"/>
+<text x="558.0" y="590" font-size="15" fill="#9aa5b1" text-anchor="middle" font-weight="400">4</text>
+<path d="M672.0 140V566" stroke="#2b3644" stroke-width="1"/>
+<text x="672.0" y="590" font-size="15" fill="#9aa5b1" text-anchor="middle" font-weight="400">6</text>
+<path d="M786.0 140V566" stroke="#2b3644" stroke-width="1"/>
+<text x="786.0" y="590" font-size="15" fill="#9aa5b1" text-anchor="middle" font-weight="400">8</text>
+<path d="M900.0 140V566" stroke="#2b3644" stroke-width="1"/>
+<text x="900.0" y="590" font-size="15" fill="#9aa5b1" text-anchor="middle" font-weight="400">10</text>
+<text x="310" y="172" font-size="18" fill="#ece7dc" text-anchor="end" font-weight="600">What depends on what</text>
+<text x="310" y="194" font-size="15" fill="#9aa5b1" text-anchor="end" font-weight="400">18 questions</text>
+<path d="M330 152H784.85a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H330z" fill="#199e70"/>
+<text x="798.85" y="169" font-size="16" fill="#ece7dc" text-anchor="start" font-weight="400">8.1</text>
+<path d="M330 176H658.31a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H330z" fill="#3987e5"/>
+<text x="672.31" y="193" font-size="16" fill="#ece7dc" text-anchor="start" font-weight="400">5.8</text>
+<text x="310" y="242" font-size="18" fill="#ece7dc" text-anchor="end" font-weight="600">Sources that disagree</text>
+<text x="310" y="264" font-size="15" fill="#9aa5b1" text-anchor="end" font-weight="400">16 questions</text>
+<path d="M330 222H807.0799999999999a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H330z" fill="#199e70"/>
+<text x="821.0799999999999" y="239" font-size="16" fill="#ece7dc" text-anchor="start" font-weight="400">8.4</text>
+<path d="M330 246H704.48a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H330z" fill="#3987e5"/>
+<text x="718.48" y="263" font-size="16" fill="#ece7dc" text-anchor="start" font-weight="400">6.6</text>
+<text x="310" y="312" font-size="18" fill="#ece7dc" text-anchor="end" font-weight="600">Simple look-ups</text>
+<text x="310" y="334" font-size="15" fill="#9aa5b1" text-anchor="end" font-weight="400">10 questions</text>
+<path d="M330 292H896.0a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H330z" fill="#199e70"/>
+<text x="910.0" y="309" font-size="16" fill="#ece7dc" text-anchor="start" font-weight="400">10.0</text>
+<path d="M330 316H896.0a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H330z" fill="#3987e5"/>
+<text x="910.0" y="333" font-size="16" fill="#ece7dc" text-anchor="start" font-weight="400">10.0</text>
+<text x="310" y="382" font-size="18" fill="#ece7dc" text-anchor="end" font-weight="600">What replaced what</text>
+<text x="310" y="404" font-size="15" fill="#9aa5b1" text-anchor="end" font-weight="400">22 questions</text>
+<path d="M330 362H861.23a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H330z" fill="#199e70"/>
+<text x="875.23" y="379" font-size="16" fill="#ece7dc" text-anchor="start" font-weight="400">9.4</text>
+<path d="M330 386H891.4399999999999a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H330z" fill="#3987e5"/>
+<text x="905.4399999999999" y="403" font-size="16" fill="#ece7dc" text-anchor="start" font-weight="400">9.9</text>
+<text x="310" y="452" font-size="18" fill="#ece7dc" text-anchor="end" font-weight="600">Why questions</text>
+<text x="310" y="474" font-size="15" fill="#9aa5b1" text-anchor="end" font-weight="400">16 questions</text>
+<path d="M330 432H771.17a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H330z" fill="#199e70"/>
+<text x="785.17" y="449" font-size="16" fill="#ece7dc" text-anchor="start" font-weight="400">7.8</text>
+<path d="M330 456H866.36a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H330z" fill="#3987e5"/>
+<text x="880.36" y="473" font-size="16" fill="#ece7dc" text-anchor="start" font-weight="400">9.5</text>
+<text x="310" y="522" font-size="18" fill="#ece7dc" text-anchor="end" font-weight="600">Changed assumptions</text>
+<text x="310" y="544" font-size="15" fill="#9aa5b1" text-anchor="end" font-weight="400">18 questions</text>
+<path d="M330 502H642.92a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H330z" fill="#199e70"/>
+<text x="656.92" y="519" font-size="16" fill="#ece7dc" text-anchor="start" font-weight="400">5.6</text>
+<path d="M330 526H896.0a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H330z" fill="#3987e5"/>
+<text x="910.0" y="543" font-size="16" fill="#ece7dc" text-anchor="start" font-weight="400">10.0</text>
+<text x="40" y="622" font-size="15" fill="#9aa5b1" text-anchor="start" font-weight="400">Marked blind by an AI judge (Claude). Small groups of questions, so read these as indications.</text>
+</svg>
