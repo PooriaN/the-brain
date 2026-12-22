@@ -278,7 +278,7 @@ The offline drafts and the handover exist in the code and are tested locally. Th
 
 ![Average score by type of question, The Brain against plain files. The Brain leads on dependencies and disagreeing sources, and trails on why questions and changed assumptions.](images/results-by-question-type.svg)
 
-The first exam was kind to plain files, and did not test The Brain at full strength; the [front page](../README.md#the-first-exam-in-full) explains why. What we know so far, with a lot of noise:
+The first exam was kind to plain files, and did not test The Brain at full strength; [Results so far](results-so-far.md) explains why. What we know so far, with a lot of noise:
 
 - **Search by meaning** is the addition with the best evidence. The lead on disagreeing sources comes from it.
 - **Typed links** clearly help with "what depends on what".

@@ -55,7 +55,47 @@ The Brain's answer should be: **June.** Anna moved it on 18 March, because the s
 6. **Fits the organisation.** Teams and topics are connected. *Designed.* It works in the tools people already use, and produces numbers, pages and documents from one memory. *Planned.*
 7. **Proven, not promised.** It sits a blind exam against simpler approaches, and the results are published, good or bad. *Exam built, improvement loop planned.*
 
-Each promise, with the problem it solves and what it is worth, is in [The solution in plain language](docs/the-solution.md). For the mechanics, read [How it works](docs/how-it-works.md). For the full design, with diagrams, components and the reasoning behind each choice, read [Solution design and architecture](docs/architecture.md).
+Each promise, with the problem it solves and what it is worth, is in [The solution in plain language](docs/the-solution.md).
+
+## Solution design and architecture
+
+![The whole system from top to bottom: sources, intake, the gatekeeper, the canonical store, everything rebuilt from the store, AI helpers, and people and tools. Proposals and approvals from helpers, people and tools go back through the gatekeeper. Each part is marked built, partly built or planned.](docs/images/architecture.svg)
+
+### Six layers, from evidence to answers
+
+Everything points back down to the original.
+
+1. **Source:** the original, kept byte for byte, with a fingerprint.
+2. **Passages:** numbered pieces of it, cut where the document itself breaks.
+3. **Statements:** who said what, when, and what replaced it.
+4. **Records:** decisions, risks, assumptions and more, each with its evidence, its reason and its links to others.
+5. **Concepts:** the shared vocabulary of terms, teams and topics.
+6. **Views:** the pages, maps and answers people see.
+
+Because passages follow the document and not our vocabulary, the vocabulary can change without breaking a single citation.
+
+### How the main parts work
+
+- **Intake.** Conversations are checked at the door: secrets are blanked out, anything that does not belong is held for a person, and each line is labelled with who said it. Automatic feeds from email, calendars and meetings are planned.
+- **The gatekeeper.** One governed writer handles every change. It checks that the passages, quotes and links are real, that nobody else changed the same thing, and that this person or AI is allowed to do it. Then it saves everything in one step, or nothing at all.
+- **The store.** Plain, readable files with a full history are the truth. Search indexes, web pages and the wiki are rebuilt from them, so losing one loses no knowledge.
+- **AI helpers.** Specialised helpers draft entries, connect them, spot conflicts and audit each other's work. They can only propose.
+- **Answers.** Search finds the right passages and records. A second step then adds what you need to use them properly: definitions, assumptions, whatever contradicts them, and the gaps.
+- **Trust.** Approvals are signed with a personal key and lapse when the words they rest on change. Sensitive sources can be erased by destroying their key. Permissions, where nothing is more visible than its sources, are designed but not built.
+
+### How it grows to an organisation
+
+**Spaces** hold knowledge and nest: the organisation, a department, a team, a bid. **Subjects**, such as a client or a product, connect the spaces that touch them. A lesson that keeps coming back in several teams moves up and becomes a rule. What Sales promised a client reaches Delivery, through the client they share.
+
+### The choices behind it
+
+- **One writer, not many.** AI makes mistakes silently, and several writers overwrite each other.
+- **Files, not a database, as the truth.** Readable, portable, and nothing locked in.
+- **Keep and mark, never overwrite.** "What did we believe in April, and why did it change?" is often the real question.
+- **Ask people about commitments, not about everything.** Nobody has time to approve each entry.
+- **Complexity must earn its place.** Each part is measured against a simpler version without it.
+
+**Read the full design:** [Solution design and architecture](docs/architecture.md) covers every component, the data model, how changes and answers flow, where it runs, the simpler alternative to each choice, and what is still open. For a gentler version, start with [How it works](docs/how-it-works.md).
 
 ## What it could be used for
 
@@ -75,45 +115,7 @@ December 2026.
 - **Works today, for one person:** sources kept exactly as received, entries that cite them, the gatekeeper, a history that survives a crash mid-save, capture of working sessions, search by words and by meaning, and AI helpers that keep it tidy.
 - **Not there yet:** teams and permissions, an always-on copy, automatic feeds, tested support for more than one AI assistant, trusted numbers and the self-writing wiki.
 
-### What we have achieved so far
-
-- **A working core.** Every entry cites the exact words behind it, every change passes one gatekeeper, and the history survived crashes forced at each stage of a save. An automated suite of 248 tests covers it.
-- **It is strong on tangled questions,** the kind that hurt organisations most. In the first full exam it beat plain files at two things: spotting where sources disagree (8.4 against 6.6 out of 10), and knowing what depends on what (8.1 against 5.8).
-- **It is honest about disagreement.** When a conflict was never settled, it usually reported both sides (8.0 against 4.9). Plain files more often gave one figure as if it were agreed.
-- **It is level on fully correct answers:** 85 of 100, against 84 and 83 for plain files.
-- **We know why it lost points, and a first fix looks promising.** More on that below.
-
-![Average score by type of question, The Brain against plain files. What depends on what: 8.1 against 5.8. Sources that disagree: 8.4 against 6.6. Simple look-ups: 10 each. What replaced what: 9.4 against 9.9. Why questions: 7.8 against 9.5. Changed assumptions: 5.6 against 10.](docs/images/results-by-question-type.svg)
-
-### The first exam, in full
-
-On 20 December 2026 the same AI model answered 100 hidden questions about a made-up organisation: about 520 documents, too many to read at once. Two AI judges marked the answers without knowing which was which. Their average scores out of 10:
-
-- **Plain files with a good search tool:** 8.61 and 8.95.
-- **The Brain:** 8.12 and 8.38.
-- **A comparable system, NVIDIA Auto Ontology:** 7.75 and 8.18 (provisional, because one preparation step failed).
-
-So on average, plain files came out slightly ahead. We then took the result apart, and found that this exam could not settle the question.
-
-**Plain files had it easy.**
-- The made-up documents repeat the same labels word for word, and every file name carries its date. One search therefore shows the whole history in order.
-- Real documents are messier. We expect the plain-files score to be close to the best that approach can do, though we have not tested that yet.
-
-**The Brain was not at full strength.**
-- Its entries were filled in by a simple script, not by the AI helpers that normally do that work. Only the ones taken from decision memos had a reason recorded.
-- Its search results showed no dates, and its newer search engine ranked results worse than the simple one it replaced.
-
-**The measuring needs work too.**
-- The same system, run three times on the same 50 questions, moved by up to 0.6 points. That is about the size of the gap between The Brain and plain files.
-- The first run did not record which steps the AI took, so our first explanation was partly wrong.
-
-### Why it lost points, and what helps
-
-The Brain lost most of its points for one reason: the right passage was not in the first search results, and the AI did not look further. We checked this on its two weakest question types, over repeated runs: when the passage was in the results, 89 of 91 answers scored 8 or more; when the AI never reached it, all 111 scored low.
-
-So we tried a small change: show the date on each result, and add the newest matches. The Brain's score rose from 7.75 to 8.50 on one half of the questions (plain files: 8.75), and from 8.50 to 8.88 on the other half (plain files: 8.47). That is a prototype on 50 questions at a time, and within the noise, so it is a promising sign and not yet a win. It is not in the code yet.
-
-**Next:** build that fix, repeat every run to measure the noise, use fresh questions, and aim the exam at the scenarios above. Plain files stay in every exam as the simple baseline, and a part that shows no benefit is a candidate for removal. See the [results](docs/evaluation/benchmark/results-track3-2026-12-20.md) and the [method](docs/evaluation/benchmark/README.md).
+**First results.** In a first blind exam of 100 questions, The Brain was strongest where knowledge is tangled: where sources disagree, and where one thing depends on another. Plain files with a good search tool were slightly ahead on average, in a test that suited them. We know the main reason The Brain lost points, and a first fix looks promising. The scores, the caveats and what comes next are in [Results so far](docs/results-so-far.md).
 
 ## The road ahead
 
@@ -135,7 +137,7 @@ At this stage your view is worth more than code. Open an issue and tell us:
 
 This is an open research project, not a product, and there is no hosted service. The code is here so the claims can be checked.
 
-- **The story:** [what it must do](docs/what-it-must-do.md), [the solution](docs/the-solution.md), [how it works](docs/how-it-works.md), [solution design and architecture](docs/architecture.md), [roadmap](ROADMAP.md).
+- **The story:** [what it must do](docs/what-it-must-do.md), [the solution](docs/the-solution.md), [how it works](docs/how-it-works.md), [solution design and architecture](docs/architecture.md), [results so far](docs/results-so-far.md), [roadmap](ROADMAP.md).
 - **The thinking behind it:** the [decision register](docs/decisions.md), the [research](docs/research/README.md) and the [glossary](CONTEXT.md).
 - **The prototype:** the code is in `brain/` and its tests in `tests/`. [Running the prototype](docs/running-the-prototype.md) is there for the curious; it is not yet meant for everyday use.
 
