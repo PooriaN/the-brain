@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1010" width="1000" height="1010" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title>The whole system, with what is built, partly built and planned</title><rect width="1000" height="1010" rx="16" fill="#0d1117"/>
+<text x="30" y="46" font-size="26" fill="#ece7dc" text-anchor="start" font-weight="600">The whole system</text>
+<rect x="560" y="29" width="26" height="18" rx="4" fill="#18202b" stroke="#5fcab9" stroke-width="2"/>
+<text x="594" y="44" font-size="16" fill="#9aa5b1" text-anchor="start" font-weight="400">built</text>
+<rect x="660" y="29" width="26" height="18" rx="4" fill="#18202b" stroke="#f0b35b" stroke-width="2"/>
+<text x="694" y="44" font-size="16" fill="#9aa5b1" text-anchor="start" font-weight="400">partly built</text>
+<rect x="800" y="29" width="26" height="18" rx="4" fill="#18202b" stroke="#76828f" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="834" y="44" font-size="16" fill="#9aa5b1" text-anchor="start" font-weight="400">planned</text>
+<rect x="30" y="70" width="860" height="114" rx="14" fill="#111822" stroke="#2b3644"/>
+<text x="50" y="97" font-size="16" fill="#9aa5b1" text-anchor="start" font-weight="600">Sources</text>
+<rect x="50.0" y="108" width="154.4" height="60" rx="9" fill="#18202b" stroke="#5fcab9" stroke-width="2"/>
+<text x="127.2" y="134.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">AI</text>
+<text x="127.2" y="154.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">conversations</text>
+<rect x="216.4" y="108" width="154.4" height="60" rx="9" fill="#18202b" stroke="#5fcab9" stroke-width="2"/>
+<text x="293.6" y="134.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">Documents,</text>
+<text x="293.6" y="154.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">spreadsheets</text>
+<rect x="382.8" y="108" width="154.4" height="60" rx="9" fill="#18202b" stroke="#76828f" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="460.0" y="134.0" font-size="16" fill="#9aa5b1" text-anchor="middle" font-weight="400">Automatic</text>
+<text x="460.0" y="154.0" font-size="16" fill="#9aa5b1" text-anchor="middle" font-weight="400">feeds</text>
+<rect x="549.2" y="108" width="154.4" height="60" rx="9" fill="#18202b" stroke="#76828f" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="626.4000000000001" y="134.0" font-size="16" fill="#9aa5b1" text-anchor="middle" font-weight="400">Videos and</text>
+<text x="626.4000000000001" y="154.0" font-size="16" fill="#9aa5b1" text-anchor="middle" font-weight="400">social posts</text>
+<rect x="715.6" y="108" width="154.4" height="60" rx="9" fill="#18202b" stroke="#76828f" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="792.8000000000001" y="134.0" font-size="16" fill="#9aa5b1" text-anchor="middle" font-weight="400">Company</text>
+<text x="792.8000000000001" y="154.0" font-size="16" fill="#9aa5b1" text-anchor="middle" font-weight="400">databases</text>
+<path d="M460 184V207" stroke="#ece7dc" stroke-width="2.5"/><path d="M460 216l-7 -12h14z" fill="#ece7dc"/>
+<rect x="30" y="216" width="860" height="114" rx="14" fill="#111822" stroke="#2b3644"/>
+<text x="50" y="243" font-size="16" fill="#9aa5b1" text-anchor="start" font-weight="600">Intake (the full route runs for conversations today)</text>
+<rect x="50.0" y="254" width="196.0" height="60" rx="9" fill="#18202b" stroke="#f0b35b" stroke-width="2"/>
+<text x="148.0" y="280.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">Guard: redact secrets,</text>
+<text x="148.0" y="300.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">hold what is out of place</text>
+<rect x="258.0" y="254" width="196.0" height="60" rx="9" fill="#18202b" stroke="#5fcab9" stroke-width="2"/>
+<text x="356.0" y="280.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">Label who</text>
+<text x="356.0" y="300.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">said what</text>
+<rect x="466.0" y="254" width="196.0" height="60" rx="9" fill="#18202b" stroke="#5fcab9" stroke-width="2"/>
+<text x="564.0" y="280.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">Seal with</text>
+<text x="564.0" y="300.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">its own key</text>
+<rect x="674.0" y="254" width="196.0" height="60" rx="9" fill="#18202b" stroke="#5fcab9" stroke-width="2"/>
+<text x="772.0" y="280.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">Cut into</text>
+<text x="772.0" y="300.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">numbered passages</text>
+<path d="M460 330V353" stroke="#ece7dc" stroke-width="2.5"/><path d="M460 362l-7 -12h14z" fill="#ece7dc"/>
+<rect x="30" y="362" width="860" height="66" rx="14" fill="#18202b" stroke="#5fcab9" stroke-width="3"/>
+<text x="460" y="391" font-size="20" fill="#ece7dc" text-anchor="middle" font-weight="700">The gatekeeper</text>
+<text x="460" y="415" font-size="16" fill="#9aa5b1" text-anchor="middle" font-weight="400">the one governed writer: checks every change, saves it in one step, records who and why</text>
+<path d="M460 428V451" stroke="#ece7dc" stroke-width="2.5"/><path d="M460 460l-7 -12h14z" fill="#ece7dc"/>
+<rect x="230" y="460" width="460" height="66" rx="14" fill="#18202b" stroke="#5fcab9" stroke-width="3"/>
+<text x="460" y="489" font-size="20" fill="#ece7dc" text-anchor="middle" font-weight="700">The canonical store</text>
+<text x="460" y="513" font-size="16" fill="#9aa5b1" text-anchor="middle" font-weight="400">sources, passages, records and links, as files with history</text>
+<path d="M460 526V549" stroke="#ece7dc" stroke-width="2.5"/><path d="M460 558l-7 -12h14z" fill="#ece7dc"/>
+<rect x="30" y="558" width="860" height="114" rx="14" fill="#111822" stroke="#2b3644"/>
+<text x="50" y="585" font-size="16" fill="#9aa5b1" text-anchor="start" font-weight="600">Rebuilt from the store, at any time</text>
+<rect x="50.0" y="596" width="154.4" height="60" rx="9" fill="#18202b" stroke="#5fcab9" stroke-width="2"/>
+<text x="127.2" y="622.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">Search by words</text>
+<text x="127.2" y="642.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">and meaning</text>
+<rect x="216.4" y="596" width="154.4" height="60" rx="9" fill="#18202b" stroke="#5fcab9" stroke-width="2"/>
+<text x="293.6" y="622.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">Links between</text>
+<text x="293.6" y="642.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">records</text>
+<rect x="382.8" y="596" width="154.4" height="60" rx="9" fill="#18202b" stroke="#5fcab9" stroke-width="2"/>
+<text x="460.0" y="622.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">Website and</text>
+<text x="460.0" y="642.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">Obsidian export</text>
+<rect x="549.2" y="596" width="154.4" height="60" rx="9" fill="#18202b" stroke="#76828f" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="626.4000000000001" y="622.0" font-size="16" fill="#9aa5b1" text-anchor="middle" font-weight="400">Self-writing</text>
+<text x="626.4000000000001" y="642.0" font-size="16" fill="#9aa5b1" text-anchor="middle" font-weight="400">wiki</text>
+<rect x="715.6" y="596" width="154.4" height="60" rx="9" fill="#18202b" stroke="#76828f" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="792.8000000000001" y="622.0" font-size="16" fill="#9aa5b1" text-anchor="middle" font-weight="400">Trusted</text>
+<text x="792.8000000000001" y="642.0" font-size="16" fill="#9aa5b1" text-anchor="middle" font-weight="400">numbers</text>
+<path d="M460 672V695" stroke="#ece7dc" stroke-width="2.5"/><path d="M460 704l-7 -12h14z" fill="#ece7dc"/>
+<rect x="30" y="704" width="860" height="114" rx="14" fill="#111822" stroke="#2b3644"/>
+<text x="50" y="731" font-size="16" fill="#9aa5b1" text-anchor="start" font-weight="600">AI helpers and understanding</text>
+<rect x="50.0" y="742" width="404.0" height="60" rx="9" fill="#18202b" stroke="#5fcab9" stroke-width="2"/>
+<text x="252.0" y="778.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">AI helpers: draft, connect, audit</text>
+<rect x="466.0" y="742" width="404.0" height="60" rx="9" fill="#18202b" stroke="#f0b35b" stroke-width="2"/>
+<text x="668.0" y="778.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">Statements: who said what, and what replaced it</text>
+<path d="M460 818V841" stroke="#ece7dc" stroke-width="2.5"/><path d="M460 850l-7 -12h14z" fill="#ece7dc"/>
+<rect x="30" y="850" width="860" height="114" rx="14" fill="#111822" stroke="#2b3644"/>
+<text x="50" y="877" font-size="16" fill="#9aa5b1" text-anchor="start" font-weight="600">People and tools</text>
+<rect x="50.0" y="888" width="196.0" height="60" rx="9" fill="#18202b" stroke="#5fcab9" stroke-width="2"/>
+<text x="148.0" y="914.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">People reading</text>
+<text x="148.0" y="934.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">and asking</text>
+<rect x="258.0" y="888" width="196.0" height="60" rx="9" fill="#18202b" stroke="#f0b35b" stroke-width="2"/>
+<text x="356.0" y="914.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">AI assistants,</text>
+<text x="356.0" y="934.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">over MCP</text>
+<rect x="466.0" y="888" width="196.0" height="60" rx="9" fill="#18202b" stroke="#76828f" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="564.0" y="914.0" font-size="16" fill="#9aa5b1" text-anchor="middle" font-weight="400">Control</text>
+<text x="564.0" y="934.0" font-size="16" fill="#9aa5b1" text-anchor="middle" font-weight="400">panel</text>
+<rect x="674.0" y="888" width="196.0" height="60" rx="9" fill="#18202b" stroke="#76828f" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="772.0" y="914.0" font-size="16" fill="#9aa5b1" text-anchor="middle" font-weight="400">Other company</text>
+<text x="772.0" y="934.0" font-size="16" fill="#9aa5b1" text-anchor="middle" font-weight="400">systems</text>
+<path d="M890 761H940" stroke="#f0b35b" stroke-width="2.5"/>
+<path d="M890 907H940" stroke="#f0b35b" stroke-width="2.5"/>
+<path d="M940 907V395H902" fill="none" stroke="#f0b35b" stroke-width="2.5"/><path d="M891 395l12 -7v14z" fill="#f0b35b"/>
+<text transform="translate(964 651) rotate(90)" font-size="17" fill="#f0b35b" text-anchor="middle">proposals and approvals go back through the gatekeeper</text>
+<text x="460" y="990" font-size="17" fill="#f0b35b" text-anchor="middle" font-weight="400">Every line that changes knowledge ends at the gatekeeper.</text>
+</svg>

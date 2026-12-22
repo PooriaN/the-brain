@@ -55,7 +55,7 @@ The Brain's answer should be: **June.** Anna moved it on 18 March, because the s
 6. **Fits the organisation.** Teams and topics are connected. *Designed.* It works in the tools people already use, and produces numbers, pages and documents from one memory. *Planned.*
 7. **Proven, not promised.** It sits a blind exam against simpler approaches, and the results are published, good or bad. *Exam built, improvement loop planned.*
 
-Each promise, with the problem it solves and what it is worth, is in [The solution in plain language](docs/the-solution.md). For the mechanics, read [How it works](docs/how-it-works.md).
+Each promise, with the problem it solves and what it is worth, is in [The solution in plain language](docs/the-solution.md). For the mechanics, read [How it works](docs/how-it-works.md). For the full design, with diagrams, components and the reasoning behind each choice, read [Solution design and architecture](docs/architecture.md).
 
 ## What it could be used for
 
@@ -109,7 +109,7 @@ At this stage your view is worth more than code. Open an issue and tell us:
 
 This is an open research project, not a product, and there is no hosted service. The code is here so the claims can be checked.
 
-- **The story:** [what it must do](docs/what-it-must-do.md), [the solution](docs/the-solution.md), [how it works](docs/how-it-works.md), [roadmap](ROADMAP.md).
+- **The story:** [what it must do](docs/what-it-must-do.md), [the solution](docs/the-solution.md), [how it works](docs/how-it-works.md), [solution design and architecture](docs/architecture.md), [roadmap](ROADMAP.md).
 - **The thinking behind it:** the [decision register](docs/decisions.md), the [research](docs/research/README.md) and the [glossary](CONTEXT.md).
 - **The prototype:** the code is in `brain/` and its tests in `tests/`. [Running the prototype](docs/running-the-prototype.md) is there for the curious; it is not yet meant for everyday use.
 

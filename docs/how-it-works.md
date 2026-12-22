@@ -30,7 +30,7 @@ An illustration:
 
 ## A document's journey
 
-1. **It arrives.** A file, a link or a captured conversation comes in. *Works today; automatic feeds are planned.* (c)
+1. **It arrives.** A file or a captured conversation comes in. *Works today; links and automatic feeds are planned.* (c)
 2. **It is checked at the door.** In captured conversations, passwords and secrets are blanked out, and anything that does not belong is held for a person. *Works today.* (c)
 3. **It is kept.** The original is stored untouched, with its fingerprint. A newer version replaces it, and both are kept. *Works today.* (a, b)
 4. **It is locked, if sensitive.** A captured conversation gets its own lock, with the key kept outside the history. *Works today, on macOS.* (h)
@@ -50,7 +50,9 @@ An illustration:
 
 ## Going deeper
 
-These are working documents, more technical and less polished.
+**[Solution design and architecture](architecture.md)** describes the whole design in detail: components, data model, how changes and answers flow, trust, growth to an organisation, and the reasons behind each choice.
+
+The rest are working documents, more technical and less polished.
 
 - [Architecture options](architecture-options.md): what was considered, and why.
 - [Knowledge contracts](knowledge-contracts.md): what each kind of entry must contain.
