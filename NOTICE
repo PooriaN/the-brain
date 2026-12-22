@@ -1,0 +1,42 @@
+The Brain
+Copyright 2026 The Brain contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes design, prompts and code ported or adapted from third-party
+open-source projects, as listed below. Each ported file names its upstream file and
+commit in its module docstring, and says whether it was ported or adapted.
+
+1. NVIDIA Auto Ontology
+   Copyright (c) 2024-2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+   Licensed under the Apache License, Version 2.0.
+   Upstream: auto-ontology, commit 2c485bedaf3efd1b0f73eb12bb3472c9a720bae0.
+   Used in: brain/statements/ (the statement layer: extraction prompt and windows,
+   statement kinds and normalisation, derived relations, audit, consolidation, digest)
+   and brain/bench/ (arm_c.py, arm_c_worker.py and overnight.py, which run the upstream
+   pipeline as a rival benchmark arm and follow its evaluation protocol).
+   Changes: adapted to the Brain's passages, evidence model and governed writer;
+   models are called through local command-line clients instead of upstream's
+   providers. The upstream code itself is not vendored: the benchmark arm runs a
+   separate local checkout of it.
+   Upstream notice: "This distribution includes open source which is archived at
+   https://opensource.nvidia.com/oss/teams/nvidia"
+
+2. NVIDIA Auto Ontology Eval
+   Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+   Licensed under the Apache License, Version 2.0.
+   Upstream: auto-ontology-eval, commit f590d1ccb0ba.
+   Used in: brain/bench/ (the evaluation protocol followed by the rival arm, and the
+   route through which the BEAM prompts below were obtained).
+
+3. BEAM judging prompts
+   Copyright (c) 2025 Mohammad Tavakoli
+   Licensed under the MIT License (full text in brain/bench/beam_prompts.py).
+   Upstream: https://github.com/mohammadtavakoli78/BEAM
+   Used in: brain/bench/beam_prompts.py, copied verbatim.
+
+The BEAM dataset (Mohammadta/BEAM on Hugging Face, CC BY-SA 4.0) is not included. It is
+downloaded at run time by brain/bench/beam.py, and no item from it is published here.
+
+Optional dependencies (not included, installed separately by the user): Docling,
+fastembed, pg8000, PostgreSQL and pgvector. Each is under its own licence.

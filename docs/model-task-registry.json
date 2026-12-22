@@ -1,0 +1,543 @@
+{
+  "schema_version": "0.1-draft",
+  "documentation_only": true,
+  "updated_at": "2026-09-29",
+  "purpose": "Reviewable responsibility and model-candidate registry; not runtime routing configuration",
+  "policy": {
+    "filter_eligibility_before_model_routing": true,
+    "eligibility_dimensions": [
+      "source_permission",
+      "approved_processor",
+      "modality",
+      "required_context",
+      "regional_constraints",
+      "available_runtime",
+      "budget"
+    ],
+    "fallback_must_preserve_source_policy": true,
+    "model_confidence_is_not_truth": true,
+    "exact_arithmetic_and_access_decisions_are_deterministic": true,
+    "consequential_change_authority": "defined separately in change-review policy",
+    "review_triggers": [
+      "model_or_provider_version_change",
+      "parser_prompt_or_ontology_change",
+      "new_source_modality_or_language",
+      "quality_cost_or_latency_regression",
+      "calibration_drift",
+      "new_failure_family"
+    ],
+    "periodic_review_cadence": "not_selected",
+    "automation_enabled": false
+  },
+  "candidates": {
+    "jev": {
+      "vendor": "TypeSafe AI",
+      "documented_model": "jev-1.13.0",
+      "status": "researched_not_tested_or_approved",
+      "checked_at": "2026-09-29",
+      "input_modalities": [
+        "text"
+      ],
+      "outputs": [
+        "Choice",
+        "Score",
+        "Noul"
+      ],
+      "known_limitations": [
+        "no_open_ended_generation",
+        "numeric_precision",
+        "date_comparison",
+        "multi_hop_indirection",
+        "adversarial_content",
+        "confident_correlated_errors"
+      ],
+      "data_processing_approval": "not_granted_for_professional_corpus",
+      "references": [
+        "https://docs.typesafe.ai/models",
+        "https://docs.typesafe.ai/introduction",
+        "https://docs.typesafe.ai/model-jaggedness/jev-1.13",
+        "https://arxiv.org/html/2609.29769v1"
+      ],
+      "kind": "documented_model_candidate"
+    },
+    "evaluated_parser_or_multimodal_processor": {
+      "kind": "unresolved_candidate_role",
+      "status": "not_evaluated_or_selected",
+      "selected_model": null,
+      "data_processing_approval": "subject_to_source_policy_before_selection"
+    },
+    "small_generative_model": {
+      "kind": "unresolved_candidate_role",
+      "status": "not_evaluated_or_selected",
+      "selected_model": null,
+      "data_processing_approval": "subject_to_source_policy_before_selection"
+    },
+    "chatgpt_interactive": {
+      "kind": "unresolved_candidate_role",
+      "status": "not_evaluated_or_selected",
+      "selected_model": null,
+      "data_processing_approval": "subject_to_source_policy_before_selection"
+    },
+    "claude_interactive": {
+      "kind": "unresolved_candidate_role",
+      "status": "not_evaluated_or_selected",
+      "selected_model": null,
+      "data_processing_approval": "subject_to_source_policy_before_selection"
+    },
+    "evaluated_generative_api": {
+      "kind": "unresolved_candidate_role",
+      "status": "not_evaluated_or_selected",
+      "selected_model": null,
+      "data_processing_approval": "subject_to_source_policy_before_selection"
+    },
+    "dedicated_reranker": {
+      "kind": "unresolved_candidate_role",
+      "status": "not_evaluated_or_selected",
+      "selected_model": null,
+      "data_processing_approval": "subject_to_source_policy_before_selection"
+    },
+    "evaluated_video_model_plus_asr_ocr": {
+      "kind": "unresolved_candidate_role",
+      "status": "not_evaluated_or_selected",
+      "selected_model": null,
+      "data_processing_approval": "subject_to_source_policy_before_selection"
+    },
+    "independent_generative_judge": {
+      "kind": "unresolved_candidate_role",
+      "status": "not_evaluated_or_selected",
+      "selected_model": null,
+      "data_processing_approval": "subject_to_source_policy_before_selection"
+    }
+  },
+  "tasks": [
+    {
+      "task_id": "source_acquisition",
+      "purpose": "Fetch authorised original/source components and record coverage",
+      "responsible_role": "connector_and_deterministic_code",
+      "candidates": [],
+      "active_model": null,
+      "selection_status": "design_only_unbenchmarked",
+      "input_contract": "versioned inputs with source references, scope and allowed processors",
+      "output_contract": "typed result or versioned proposal with evidence and explicit uncertainty",
+      "measures": [
+        "integrity",
+        "coverage",
+        "latency",
+        "access_denials"
+      ],
+      "fallback": "partial_or_needs_access",
+      "owner": "unassigned",
+      "evaluation_dataset": null,
+      "prompt_version": null,
+      "approved_thresholds": null,
+      "last_evaluated_at": null
+    },
+    {
+      "task_id": "structured_parsing",
+      "purpose": "Preserve document structure, cells, media and locators",
+      "responsible_role": "parser_ocr_transcription",
+      "candidates": [
+        "evaluated_parser_or_multimodal_processor"
+      ],
+      "active_model": null,
+      "selection_status": "design_only_unbenchmarked",
+      "input_contract": "versioned inputs with source references, scope and allowed processors",
+      "output_contract": "typed result or versioned proposal with evidence and explicit uncertainty",
+      "measures": [
+        "numeric_fidelity",
+        "structure_fidelity",
+        "location_accuracy"
+      ],
+      "fallback": "alternate_approved_parser_or_review",
+      "owner": "unassigned",
+      "evaluation_dataset": null,
+      "prompt_version": null,
+      "approved_thresholds": null,
+      "last_evaluated_at": null
+    },
+    {
+      "task_id": "intake_triage",
+      "purpose": "Classify source and propose appropriate processing depth",
+      "responsible_role": "rules_then_bounded_classifier",
+      "candidates": [
+        "jev",
+        "small_generative_model"
+      ],
+      "active_model": null,
+      "selection_status": "design_only_unbenchmarked",
+      "input_contract": "versioned inputs with source references, scope and allowed processors",
+      "output_contract": "typed result or versioned proposal with evidence and explicit uncertainty",
+      "measures": [
+        "misrouting",
+        "unknown_detection",
+        "total_cost"
+      ],
+      "fallback": "generative_reasoner_or_review",
+      "owner": "unassigned",
+      "evaluation_dataset": null,
+      "prompt_version": null,
+      "approved_thresholds": null,
+      "last_evaluated_at": null
+    },
+    {
+      "task_id": "semantic_extraction",
+      "purpose": "Extract claims, arguments, assumptions and qualifications",
+      "responsible_role": "interactive_reasoner_or_generative_worker",
+      "candidates": [
+        "chatgpt_interactive",
+        "claude_interactive",
+        "evaluated_generative_api"
+      ],
+      "active_model": null,
+      "selection_status": "design_only_unbenchmarked",
+      "input_contract": "versioned inputs with source references, scope and allowed processors",
+      "output_contract": "typed result or versioned proposal with evidence and explicit uncertainty",
+      "measures": [
+        "supported_claims",
+        "omitted_qualifications",
+        "coverage"
+      ],
+      "fallback": "request_missing_context_or_review",
+      "owner": "unassigned",
+      "evaluation_dataset": null,
+      "prompt_version": null,
+      "approved_thresholds": null,
+      "last_evaluated_at": null
+    },
+    {
+      "task_id": "definition_alignment",
+      "purpose": "Resolve concept definitions and detect naming drift",
+      "responsible_role": "generative_reasoner",
+      "candidates": [
+        "chatgpt_interactive",
+        "claude_interactive",
+        "evaluated_generative_api"
+      ],
+      "active_model": null,
+      "selection_status": "design_only_unbenchmarked",
+      "input_contract": "versioned inputs with source references, scope and allowed processors",
+      "output_contract": "typed result or versioned proposal with evidence and explicit uncertainty",
+      "measures": [
+        "incorrect_equivalence",
+        "scope_preservation"
+      ],
+      "fallback": "keep_separate_candidates",
+      "owner": "unassigned",
+      "evaluation_dataset": null,
+      "prompt_version": null,
+      "approved_thresholds": null,
+      "last_evaluated_at": null
+    },
+    {
+      "task_id": "entity_candidate_triage",
+      "purpose": "Rank prepared possible identity matches",
+      "responsible_role": "deterministic_candidates_then_classifier",
+      "candidates": [
+        "jev",
+        "small_generative_model"
+      ],
+      "active_model": null,
+      "selection_status": "design_only_unbenchmarked",
+      "input_contract": "versioned inputs with source references, scope and allowed processors",
+      "output_contract": "typed result or versioned proposal with evidence and explicit uncertainty",
+      "measures": [
+        "false_merges",
+        "missed_matches",
+        "calibration"
+      ],
+      "fallback": "reasoner_or_human_review",
+      "owner": "unassigned",
+      "evaluation_dataset": null,
+      "prompt_version": null,
+      "approved_thresholds": null,
+      "last_evaluated_at": null
+    },
+    {
+      "task_id": "estimate_extraction",
+      "purpose": "Map workbook values to activity, phase, unit, scenario and evidence",
+      "responsible_role": "deterministic_spreadsheet_reader_plus_reasoner",
+      "candidates": [
+        "chatgpt_interactive",
+        "claude_interactive",
+        "evaluated_generative_api"
+      ],
+      "active_model": null,
+      "selection_status": "design_only_unbenchmarked",
+      "input_contract": "versioned inputs with source references, scope and allowed processors",
+      "output_contract": "typed result or versioned proposal with evidence and explicit uncertainty",
+      "measures": [
+        "exact_value",
+        "unit_scope_fidelity",
+        "formula_provenance"
+      ],
+      "fallback": "mark_unresolved_no_imputation",
+      "owner": "unassigned",
+      "evaluation_dataset": null,
+      "prompt_version": null,
+      "approved_thresholds": null,
+      "last_evaluated_at": null
+    },
+    {
+      "task_id": "arithmetic_and_units",
+      "purpose": "Compute and compare exact quantities under explicit unit rules",
+      "responsible_role": "deterministic_code",
+      "candidates": [],
+      "active_model": null,
+      "selection_status": "design_only_unbenchmarked",
+      "input_contract": "versioned inputs with source references, scope and allowed processors",
+      "output_contract": "typed result or versioned proposal with evidence and explicit uncertainty",
+      "measures": [
+        "exactness",
+        "invalid_unit_rejection"
+      ],
+      "fallback": "reject_ambiguous_operation",
+      "owner": "unassigned",
+      "evaluation_dataset": null,
+      "prompt_version": null,
+      "approved_thresholds": null,
+      "last_evaluated_at": null
+    },
+    {
+      "task_id": "context_expansion",
+      "purpose": "Assemble definitions, rationale, evidence and exceptions needed for a task",
+      "responsible_role": "retrieval_plus_reasoner",
+      "candidates": [
+        "chatgpt_interactive",
+        "claude_interactive",
+        "evaluated_generative_api"
+      ],
+      "active_model": null,
+      "selection_status": "design_only_unbenchmarked",
+      "input_contract": "versioned inputs with source references, scope and allowed processors",
+      "output_contract": "typed result or versioned proposal with evidence and explicit uncertainty",
+      "measures": [
+        "dependency_coverage",
+        "missing_exceptions",
+        "usefulness"
+      ],
+      "fallback": "expand_evidence_or_report_gap",
+      "owner": "unassigned",
+      "evaluation_dataset": null,
+      "prompt_version": null,
+      "approved_thresholds": null,
+      "last_evaluated_at": null
+    },
+    {
+      "task_id": "retrieval_reranking",
+      "purpose": "Rank evidence candidates without suppressing decisive counterevidence",
+      "responsible_role": "hybrid_search_and_reranker",
+      "candidates": [
+        "dedicated_reranker",
+        "jev"
+      ],
+      "active_model": null,
+      "selection_status": "design_only_unbenchmarked",
+      "input_contract": "versioned inputs with source references, scope and allowed processors",
+      "output_contract": "typed result or versioned proposal with evidence and explicit uncertainty",
+      "measures": [
+        "recall",
+        "counterevidence_retention",
+        "latency"
+      ],
+      "fallback": "broader_retrieval",
+      "owner": "unassigned",
+      "evaluation_dataset": null,
+      "prompt_version": null,
+      "approved_thresholds": null,
+      "last_evaluated_at": null
+    },
+    {
+      "task_id": "contradiction_triage",
+      "purpose": "Identify potentially conflicting attributed assertions",
+      "responsible_role": "rules_and_reasoner",
+      "candidates": [
+        "jev",
+        "evaluated_generative_api"
+      ],
+      "active_model": null,
+      "selection_status": "design_only_unbenchmarked",
+      "input_contract": "versioned inputs with source references, scope and allowed processors",
+      "output_contract": "typed result or versioned proposal with evidence and explicit uncertainty",
+      "measures": [
+        "false_conflicts",
+        "missed_conflicts",
+        "scope_time_accuracy"
+      ],
+      "fallback": "preserve_both_and_review",
+      "owner": "unassigned",
+      "evaluation_dataset": null,
+      "prompt_version": null,
+      "approved_thresholds": null,
+      "last_evaluated_at": null
+    },
+    {
+      "task_id": "synthesis",
+      "purpose": "Create connected articles and new applications with explicit evidential status",
+      "responsible_role": "interactive_reasoner_or_generative_worker",
+      "candidates": [
+        "chatgpt_interactive",
+        "claude_interactive",
+        "evaluated_generative_api"
+      ],
+      "active_model": null,
+      "selection_status": "design_only_unbenchmarked",
+      "input_contract": "versioned inputs with source references, scope and allowed processors",
+      "output_contract": "typed result or versioned proposal with evidence and explicit uncertainty",
+      "measures": [
+        "support",
+        "reasoning_quality",
+        "usefulness",
+        "citation_precision"
+      ],
+      "fallback": "qualify_or_abstain",
+      "owner": "unassigned",
+      "evaluation_dataset": null,
+      "prompt_version": null,
+      "approved_thresholds": null,
+      "last_evaluated_at": null
+    },
+    {
+      "task_id": "ontology_proposals",
+      "purpose": "Propose definitions and relationship changes with affected records",
+      "responsible_role": "generative_reasoner",
+      "candidates": [
+        "chatgpt_interactive",
+        "claude_interactive",
+        "evaluated_generative_api"
+      ],
+      "active_model": null,
+      "selection_status": "design_only_unbenchmarked",
+      "input_contract": "versioned inputs with source references, scope and allowed processors",
+      "output_contract": "typed result or versioned proposal with evidence and explicit uncertainty",
+      "measures": [
+        "semantic_consistency",
+        "migration_impact",
+        "review_effort"
+      ],
+      "fallback": "retain_existing_schema_and_review",
+      "owner": "unassigned",
+      "evaluation_dataset": null,
+      "prompt_version": null,
+      "approved_thresholds": null,
+      "last_evaluated_at": null
+    },
+    {
+      "task_id": "video_understanding",
+      "purpose": "Relate speech, visible text, scenes and source context with timestamps",
+      "responsible_role": "approved_multimodal_processor",
+      "candidates": [
+        "evaluated_video_model_plus_asr_ocr"
+      ],
+      "active_model": null,
+      "selection_status": "design_only_unbenchmarked",
+      "input_contract": "versioned inputs with source references, scope and allowed processors",
+      "output_contract": "typed result or versioned proposal with evidence and explicit uncertainty",
+      "measures": [
+        "speech_visual_coverage",
+        "attribution",
+        "sampling_omissions"
+      ],
+      "fallback": "partial_capture_or_review",
+      "owner": "unassigned",
+      "evaluation_dataset": null,
+      "prompt_version": null,
+      "approved_thresholds": null,
+      "last_evaluated_at": null
+    },
+    {
+      "task_id": "validation",
+      "purpose": "Check IDs, source spans, schema, permissions and expected revisions",
+      "responsible_role": "deterministic_code",
+      "candidates": [],
+      "active_model": null,
+      "selection_status": "design_only_unbenchmarked",
+      "input_contract": "versioned inputs with source references, scope and allowed processors",
+      "output_contract": "typed result or versioned proposal with evidence and explicit uncertainty",
+      "measures": [
+        "invalid_write_rejection",
+        "replay_safety",
+        "authorization"
+      ],
+      "fallback": "reject_and_explain",
+      "owner": "unassigned",
+      "evaluation_dataset": null,
+      "prompt_version": null,
+      "approved_thresholds": null,
+      "last_evaluated_at": null
+    },
+    {
+      "task_id": "semantic_evaluation",
+      "purpose": "Assess narrow evidence-based rubrics with human calibration",
+      "responsible_role": "deterministic_checks_plus_calibrated_judges",
+      "candidates": [
+        "jev",
+        "independent_generative_judge"
+      ],
+      "active_model": null,
+      "selection_status": "design_only_unbenchmarked",
+      "input_contract": "versioned inputs with source references, scope and allowed processors",
+      "output_contract": "typed result or versioned proposal with evidence and explicit uncertainty",
+      "measures": [
+        "human_agreement",
+        "confident_errors",
+        "correlated_errors"
+      ],
+      "fallback": "human_adjudication",
+      "owner": "unassigned",
+      "evaluation_dataset": null,
+      "prompt_version": null,
+      "approved_thresholds": null,
+      "last_evaluated_at": null
+    },
+    {
+      "task_id": "failure_diagnosis",
+      "purpose": "Investigate reports and test causal hypotheses",
+      "responsible_role": "trace_analysis_and_generative_reasoner",
+      "candidates": [
+        "chatgpt_interactive",
+        "claude_interactive",
+        "evaluated_generative_api"
+      ],
+      "active_model": null,
+      "selection_status": "design_only_unbenchmarked",
+      "input_contract": "versioned inputs with source references, scope and allowed processors",
+      "output_contract": "typed result or versioned proposal with evidence and explicit uncertainty",
+      "measures": [
+        "reproduction",
+        "causal_evidence",
+        "regression_rate"
+      ],
+      "fallback": "unresolved_hypothesis",
+      "owner": "unassigned",
+      "evaluation_dataset": null,
+      "prompt_version": null,
+      "approved_thresholds": null,
+      "last_evaluated_at": null
+    },
+    {
+      "task_id": "change_preparation",
+      "purpose": "Prepare reviewable knowledge or software changes and evaluation evidence",
+      "responsible_role": "tools_and_generative_reasoner",
+      "candidates": [
+        "chatgpt_interactive",
+        "claude_interactive",
+        "evaluated_generative_api"
+      ],
+      "active_model": null,
+      "selection_status": "design_only_unbenchmarked",
+      "input_contract": "versioned inputs with source references, scope and allowed processors",
+      "output_contract": "typed result or versioned proposal with evidence and explicit uncertainty",
+      "measures": [
+        "test_results",
+        "impact_coverage",
+        "rollback_readiness"
+      ],
+      "fallback": "review_required",
+      "owner": "unassigned",
+      "evaluation_dataset": null,
+      "prompt_version": null,
+      "approved_thresholds": null,
+      "last_evaluated_at": null
+    }
+  ]
+}

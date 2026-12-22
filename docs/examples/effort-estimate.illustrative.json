@@ -1,0 +1,24 @@
+{
+  "record_type": "effort_estimate_example",
+  "status": "illustrative_not_imported_or_approved",
+  "origin": "User's hypothetical example in the design conversation on 2026-09-29",
+  "proposal_id": null,
+  "activity_id": null,
+  "activity_definition_ref": null,
+  "allocations": [
+    {"phase_id": null, "phase_position_in_example": 1, "value": 6, "unit": "person_day"},
+    {"phase_id": null, "phase_position_in_example": 2, "value": 10, "unit": "person_day"},
+    {"phase_id": null, "phase_position_in_example": 3, "value": 8, "unit": "person_day"}
+  ],
+  "hours_per_person_day": null,
+  "scenario": null,
+  "source_workbook_revision": null,
+  "source_cell_ranges": [],
+  "formula": null,
+  "rationale_status": "not_supplied_for_example",
+  "supporting_analysis_refs": [],
+  "assumption_refs": [],
+  "decision_ref": null,
+  "reusable_rule": false,
+  "missing_information": ["actual proposal", "activity and phase definitions", "source cells", "assumptions", "reasoning", "approval status"]
+}

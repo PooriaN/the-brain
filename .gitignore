@@ -1,0 +1,23 @@
+# Your knowledge store and everything derived from it stay local.
+/store/
+/site/
+/vault/
+/exports/
+/drafts/
+/quarantine/
+/curation-inbox/
+/.brain-cache/
+
+# Local configuration (copy the .example files and edit).
+.mcp.json
+.claude/settings.json
+.claude/settings.local.json
+config/*.local.json
+
+# Python
+__pycache__/
+*.pyc
+.venv*/
+
+# Operating system
+.DS_Store

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "the-brain": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "brain.mcp_server"
+      ],
+      "env": {
+        "PYTHONPATH": "/path/to/the-brain"
+      }
+    }
+  }
+}
