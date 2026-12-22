@@ -76,7 +76,7 @@ Because passages follow the document and not our vocabulary, the vocabulary can 
 
 ### How the main parts work
 
-- **Intake.** Conversations are checked at the door: secrets are blanked out, anything that does not belong is held for a person, and each line is labelled with who said it. Automatic feeds from email, calendars and meetings are planned.
+- **Intake.** Every kind of source takes one route in: documents, spreadsheets and conversations today, and later feeds, links and videos. Each is kept in its original form, marked with where it came from, and cut into numbered passages that answers can cite. In a conversation, each turn is also labelled with who said it. A guard at the door blanks out secrets and holds anything that does not belong; today it checks conversations only. Automatic feeds from email, calendars and meetings are planned.
 - **The gatekeeper.** One governed writer handles every change. It checks that the passages, quotes and links are real, that nobody else changed the same thing, and that this person or AI is allowed to do it. Then it saves everything in one step, or nothing at all.
 - **The store.** Plain, readable files with a full history are the truth. Search indexes, web pages and the wiki are rebuilt from them, so losing one loses no knowledge.
 - **AI helpers.** Specialised helpers draft entries, connect them, spot conflicts and audit each other's work. They can only propose.

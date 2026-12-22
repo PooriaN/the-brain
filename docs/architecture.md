@@ -110,7 +110,9 @@ This is what lets the system answer "what is affected if this changes?".
 
 ## 4. Getting knowledge in
 
-![Intake: an item arrives, the guard blanks out secrets or holds what does not belong, speakers are labelled, it is sealed if sensitive, cut into passages and saved, and AI helpers draft records from it.](images/intake-flow.svg)
+![Intake: a conversation or file arrives, the guard blanks out secrets or holds what does not belong, its origin is noted, it is sealed if sensitive, read and cut into passages, and saved, and AI helpers draft records from it.](images/intake-flow.svg)
+
+Intake is designed for every kind of source: documents, spreadsheets, conversations, and later feeds, links and videos. The route is the same; what differs is how each kind is read and what counts as its origin. How much of the route runs today depends on the source:
 
 - **Conversations** with one AI assistant (Claude Code) are captured automatically when a session ends, and take the whole route above. *Built.*
 - **Files** are added by hand. Markdown, text, Word, Excel and CSV work out of the box; PDF, PowerPoint and HTML need an optional converter. They do not yet pass the guard or get sealed automatically. *Built.*
@@ -119,7 +121,7 @@ This is what lets the system answer "what is affected if this changes?".
 
 Two rules apply to all of them:
 
-- **Speaker accuracy.** The person's own words, an assistant's reply and a report from another AI agent are labelled differently. A line someone merely quoted does not count as their own.
+- **Clear origin.** A document keeps its file name, the date it was added and its original file. In a conversation, each turn is also labelled with who said it: the person's own words, an assistant's reply and a report from another AI agent are labelled differently. A line someone merely quoted does not count as their own.
 - **Honest coverage.** If part of an item could not be read, that is recorded with it. A partial capture must never pass for a complete one.
 
 ## 5. The gatekeeper: how anything changes

@@ -30,7 +30,7 @@ If you agree with [what any good solution must satisfy](what-it-must-do.md), the
 
 *Partly built: working sessions with an AI assistant are captured; automatic feeds are planned. Answers N1, Q5, Q8.*
 
-- **What it does:** connect a source once. Conversations and documents flow in, labelled with who said what, and gaps are shown.
+- **What it does:** connect a source once. Documents, spreadsheets and conversations flow in, each marked with where it came from (in a conversation, also who said what), and gaps are shown.
 - **The problem:** nobody writes things down, and partial capture passes for complete.
 - **The value:** no extra work, and an honest picture of what is missing.
 

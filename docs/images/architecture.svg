@@ -25,18 +25,18 @@
 <text x="792.8000000000001" y="154.0" font-size="16" fill="#9aa5b1" text-anchor="middle" font-weight="400">databases</text>
 <path d="M460 184V207" stroke="#ece7dc" stroke-width="2.5"/><path d="M460 216l-7 -12h14z" fill="#ece7dc"/>
 <rect x="30" y="216" width="860" height="114" rx="14" fill="#111822" stroke="#2b3644"/>
-<text x="50" y="243" font-size="16" fill="#9aa5b1" text-anchor="start" font-weight="600">Intake (the full route runs for conversations today)</text>
+<text x="50" y="243" font-size="16" fill="#9aa5b1" text-anchor="start" font-weight="600">Intake: one route for every kind of source (files skip the guard and automatic sealing today)</text>
 <rect x="50.0" y="254" width="196.0" height="60" rx="9" fill="#18202b" stroke="#f0b35b" stroke-width="2"/>
 <text x="148.0" y="280.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">Guard: redact secrets,</text>
 <text x="148.0" y="300.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">hold what is out of place</text>
 <rect x="258.0" y="254" width="196.0" height="60" rx="9" fill="#18202b" stroke="#5fcab9" stroke-width="2"/>
-<text x="356.0" y="280.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">Label who</text>
-<text x="356.0" y="300.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">said what</text>
+<text x="356.0" y="280.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">Note its origin: which</text>
+<text x="356.0" y="300.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">file or speaker, and when</text>
 <rect x="466.0" y="254" width="196.0" height="60" rx="9" fill="#18202b" stroke="#5fcab9" stroke-width="2"/>
 <text x="564.0" y="280.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">Seal with</text>
 <text x="564.0" y="300.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">its own key</text>
 <rect x="674.0" y="254" width="196.0" height="60" rx="9" fill="#18202b" stroke="#5fcab9" stroke-width="2"/>
-<text x="772.0" y="280.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">Cut into</text>
+<text x="772.0" y="280.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">Read it and cut into</text>
 <text x="772.0" y="300.0" font-size="16" fill="#ece7dc" text-anchor="middle" font-weight="400">numbered passages</text>
 <path d="M460 330V353" stroke="#ece7dc" stroke-width="2.5"/><path d="M460 362l-7 -12h14z" fill="#ece7dc"/>
 <rect x="30" y="362" width="860" height="66" rx="14" fill="#18202b" stroke="#5fcab9" stroke-width="3"/>
