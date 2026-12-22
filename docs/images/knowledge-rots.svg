@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title>Knowledge rots, quietly</title><rect width="1000" height="420" rx="16" fill="#0d1117"/>
+<text x="40" y="52" font-size="26" fill="#ece7dc" text-anchor="start" font-weight="600">One launch date, three documents</text>
+<rect x="40" y="84" width="280" height="210" rx="10" fill="#18202b" stroke="#ea7f7f" stroke-width="2"/>
+<text x="62" y="118" font-size="19" fill="#ece7dc" text-anchor="start" font-weight="600">Project plan</text>
+<text x="298" y="118" font-size="16" fill="#9aa5b1" text-anchor="end" font-weight="400">3 March</text>
+<path d="M62 134H298" fill="none" stroke="#2b3644" stroke-width="1.5"/>
+<text x="62" y="172" font-size="18" fill="#9aa5b1" text-anchor="start" font-weight="400">Launch date:</text>
+<text x="62" y="222" font-size="40" fill="#ea7f7f" text-anchor="start" font-weight="700" text-decoration="line-through">April</text>
+<text x="62" y="270" font-size="16" fill="#ea7f7f" text-anchor="start" font-weight="400">replaced</text>
+<rect x="360" y="84" width="280" height="210" rx="10" fill="#18202b" stroke="#5fcab9" stroke-width="2"/>
+<text x="382" y="118" font-size="19" fill="#ece7dc" text-anchor="start" font-weight="600">Team chat</text>
+<text x="618" y="118" font-size="16" fill="#9aa5b1" text-anchor="end" font-weight="400">18 March</text>
+<path d="M382 134H618" fill="none" stroke="#2b3644" stroke-width="1.5"/>
+<text x="382" y="172" font-size="18" fill="#9aa5b1" text-anchor="start" font-weight="400">fyi launch moves to</text>
+<text x="382" y="222" font-size="40" fill="#5fcab9" text-anchor="start" font-weight="700">June</text>
+<text x="382" y="270" font-size="16" fill="#5fcab9" text-anchor="start" font-weight="400">the only record of the change</text>
+<rect x="680" y="84" width="280" height="210" rx="10" fill="#18202b" stroke="#ea7f7f" stroke-width="2"/>
+<text x="702" y="118" font-size="19" fill="#ece7dc" text-anchor="start" font-weight="600">Status report</text>
+<text x="938" y="118" font-size="16" fill="#9aa5b1" text-anchor="end" font-weight="400">2 May</text>
+<path d="M702 134H938" fill="none" stroke="#2b3644" stroke-width="1.5"/>
+<text x="702" y="172" font-size="18" fill="#9aa5b1" text-anchor="start" font-weight="400">Launch date:</text>
+<text x="702" y="222" font-size="40" fill="#ea7f7f" text-anchor="start" font-weight="700" text-decoration="line-through">April</text>
+<text x="702" y="270" font-size="16" fill="#ea7f7f" text-anchor="start" font-weight="400">copied from the old plan</text>
+<rect x="40" y="322" width="920" height="68" rx="10" fill="#18202b" stroke="#f0b35b" stroke-width="1.5"/>
+<text x="500" y="364" font-size="23" fill="#f0b35b" text-anchor="middle" font-weight="600">Search finds all three. Which one is true now?</text>
+</svg>

@@ -5,7 +5,7 @@ Language for a personal knowledge base intended to evolve into one organisationa
 ## Language
 
 **The Brain**:
-One unified body of professional knowledge and learning, connecting material across projects to deepen understanding and improve work outputs.
+An evidence-first memory for work and learning. It captures what its user reads, watches, discusses and decides, keeps it current and connected, and gives them and their AI assistants trustworthy answers and a head start on new work, each answer traceable to its source. Personal today; the vision is a team's, then an organisation's, shared memory (D-078, D-079).
 _Avoid_: A separate brain per project
 
 **Knowledge synthesis**:

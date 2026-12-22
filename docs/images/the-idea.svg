@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 590" width="1000" height="590" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title>Everything in, one trusted memory, answers everywhere</title><rect width="1000" height="590" rx="16" fill="#0d1117"/>
+<text x="500" y="52" font-size="26" fill="#ece7dc" text-anchor="middle" font-weight="600">Everything in. One trusted memory. Answers everywhere.</text>
+<text x="145" y="98" font-size="18" fill="#f0b35b" text-anchor="middle" font-weight="600">Collected</text>
+<text x="500" y="98" font-size="18" fill="#5fcab9" text-anchor="middle" font-weight="600">The Brain</text>
+<text x="855" y="98" font-size="18" fill="#7fb4ef" text-anchor="middle" font-weight="600">Used everywhere</text>
+<rect x="40" y="116" width="210" height="54" rx="10" fill="#18202b" stroke="#f0b35b" stroke-width="1.5"/>
+<text x="145" y="149" font-size="18" fill="#ece7dc" text-anchor="middle" font-weight="400">Meetings and calls</text>
+<rect x="750" y="116" width="210" height="54" rx="10" fill="#18202b" stroke="#7fb4ef" stroke-width="1.5"/>
+<text x="855" y="149" font-size="18" fill="#ece7dc" text-anchor="middle" font-weight="400">Any AI assistant</text>
+<path d="M250 143C275 143 275 318 300 318" fill="none" stroke="#f0b35b" stroke-width="1.8"/>
+<path d="M700 318C725 318 725 143 750 143" fill="none" stroke="#7fb4ef" stroke-width="1.8"/>
+<rect x="40" y="186" width="210" height="54" rx="10" fill="#18202b" stroke="#f0b35b" stroke-width="1.5"/>
+<text x="145" y="219" font-size="18" fill="#ece7dc" text-anchor="middle" font-weight="400">Team chat</text>
+<rect x="750" y="186" width="210" height="54" rx="10" fill="#18202b" stroke="#7fb4ef" stroke-width="1.5"/>
+<text x="855" y="219" font-size="18" fill="#ece7dc" text-anchor="middle" font-weight="400">A self-writing wiki</text>
+<path d="M250 213C275 213 275 318 300 318" fill="none" stroke="#f0b35b" stroke-width="1.8"/>
+<path d="M700 318C725 318 725 213 750 213" fill="none" stroke="#7fb4ef" stroke-width="1.8"/>
+<rect x="40" y="256" width="210" height="54" rx="10" fill="#18202b" stroke="#f0b35b" stroke-width="1.5"/>
+<text x="145" y="289" font-size="18" fill="#ece7dc" text-anchor="middle" font-weight="400">Documents</text>
+<rect x="750" y="256" width="210" height="54" rx="10" fill="#18202b" stroke="#7fb4ef" stroke-width="1.5"/>
+<text x="855" y="289" font-size="18" fill="#ece7dc" text-anchor="middle" font-weight="400">A map of connections</text>
+<path d="M250 283C275 283 275 318 300 318" fill="none" stroke="#f0b35b" stroke-width="1.8"/>
+<path d="M700 318C725 318 725 283 750 283" fill="none" stroke="#7fb4ef" stroke-width="1.8"/>
+<rect x="40" y="326" width="210" height="54" rx="10" fill="#18202b" stroke="#f0b35b" stroke-width="1.5"/>
+<text x="145" y="359" font-size="18" fill="#ece7dc" text-anchor="middle" font-weight="400">Tasks and projects</text>
+<rect x="750" y="326" width="210" height="54" rx="10" fill="#18202b" stroke="#7fb4ef" stroke-width="1.5"/>
+<text x="855" y="359" font-size="18" fill="#ece7dc" text-anchor="middle" font-weight="400">Trusted numbers</text>
+<path d="M250 353C275 353 275 318 300 318" fill="none" stroke="#f0b35b" stroke-width="1.8"/>
+<path d="M700 318C725 318 725 353 750 353" fill="none" stroke="#7fb4ef" stroke-width="1.8"/>
+<rect x="40" y="396" width="210" height="54" rx="10" fill="#18202b" stroke="#f0b35b" stroke-width="1.5"/>
+<text x="145" y="429" font-size="18" fill="#ece7dc" text-anchor="middle" font-weight="400">Spreadsheets, data</text>
+<rect x="750" y="396" width="210" height="54" rx="10" fill="#18202b" stroke="#7fb4ef" stroke-width="1.5"/>
+<text x="855" y="429" font-size="18" fill="#ece7dc" text-anchor="middle" font-weight="400">Things to approve</text>
+<path d="M250 423C275 423 275 318 300 318" fill="none" stroke="#f0b35b" stroke-width="1.8"/>
+<path d="M700 318C725 318 725 423 750 423" fill="none" stroke="#7fb4ef" stroke-width="1.8"/>
+<rect x="40" y="466" width="210" height="54" rx="10" fill="#18202b" stroke="#f0b35b" stroke-width="1.5"/>
+<text x="145" y="499" font-size="18" fill="#ece7dc" text-anchor="middle" font-weight="400">Videos and links</text>
+<rect x="750" y="466" width="210" height="54" rx="10" fill="#18202b" stroke="#7fb4ef" stroke-width="1.5"/>
+<text x="855" y="499" font-size="18" fill="#ece7dc" text-anchor="middle" font-weight="400">Other systems</text>
+<path d="M250 493C275 493 275 318 300 318" fill="none" stroke="#f0b35b" stroke-width="1.8"/>
+<path d="M700 318C725 318 725 493 750 493" fill="none" stroke="#7fb4ef" stroke-width="1.8"/>
+<rect x="300" y="116" width="400" height="404" rx="16" fill="#111822" stroke="#5fcab9" stroke-width="2"/>
+<rect x="318" y="132" width="364" height="66" rx="10" fill="#18202b" stroke="#2b3644" stroke-width="1.5"/>
+<rect x="318" y="132" width="6" height="66" rx="3" fill="#ea7f7f"/>
+<text x="342" y="160" font-size="19" fill="#ece7dc" text-anchor="start" font-weight="600">A careful front door</text>
+<text x="342" y="184" font-size="17" fill="#9aa5b1" text-anchor="start" font-weight="400">keeps out secrets</text>
+<rect x="318" y="208" width="364" height="66" rx="10" fill="#18202b" stroke="#2b3644" stroke-width="1.5"/>
+<rect x="318" y="208" width="6" height="66" rx="3" fill="#f0b35b"/>
+<text x="342" y="236" font-size="19" fill="#ece7dc" text-anchor="start" font-weight="600">One gatekeeper</text>
+<text x="342" y="260" font-size="17" fill="#9aa5b1" text-anchor="start" font-weight="400">checks every change before it is saved</text>
+<rect x="318" y="284" width="364" height="66" rx="10" fill="#18202b" stroke="#2b3644" stroke-width="1.5"/>
+<rect x="318" y="284" width="6" height="66" rx="3" fill="#5fcab9"/>
+<text x="342" y="312" font-size="19" fill="#ece7dc" text-anchor="start" font-weight="600">A connected memory</text>
+<text x="342" y="336" font-size="17" fill="#9aa5b1" text-anchor="start" font-weight="400">facts, decisions, risks, with sources</text>
+<rect x="318" y="360" width="364" height="66" rx="10" fill="#18202b" stroke="#2b3644" stroke-width="1.5"/>
+<rect x="318" y="360" width="6" height="66" rx="3" fill="#7fb4ef"/>
+<text x="342" y="388" font-size="19" fill="#ece7dc" text-anchor="start" font-weight="600">Understanding</text>
+<text x="342" y="412" font-size="17" fill="#9aa5b1" text-anchor="start" font-weight="400">what changed, and who disagrees</text>
+<rect x="318" y="436" width="364" height="66" rx="10" fill="#18202b" stroke="#2b3644" stroke-width="1.5"/>
+<rect x="318" y="436" width="6" height="66" rx="3" fill="#a99bf2"/>
+<text x="342" y="464" font-size="19" fill="#ece7dc" text-anchor="start" font-weight="600">AI helpers</text>
+<text x="342" y="488" font-size="17" fill="#9aa5b1" text-anchor="start" font-weight="400">keep it tidy and current</text>
+<text x="500" y="560" font-size="17" fill="#9aa5b1" text-anchor="middle" font-weight="400">The vision. Today the middle runs for one person; most of the edges are still planned.</text>
+</svg>

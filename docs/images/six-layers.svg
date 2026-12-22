@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><title>Six layers, one rule: everything points back down</title><rect width="1000" height="560" rx="16" fill="#0d1117"/>
+<text x="40" y="52" font-size="26" fill="#ece7dc" text-anchor="start" font-weight="600">Six layers. One rule: everything points back down.</text>
+<rect x="40" y="82" width="800" height="62" rx="10" fill="#18202b" stroke="#7fb4ef" stroke-width="1.5"/>
+<text x="66" y="121" font-size="22" fill="#7fb4ef" text-anchor="start" font-weight="700">6</text>
+<text x="104" y="120" font-size="21" fill="#ece7dc" text-anchor="start" font-weight="600">Views</text>
+<text x="262" y="120" font-size="19" fill="#9aa5b1" text-anchor="start" font-weight="400">what people read: pages, maps, the wiki</text>
+<rect x="40" y="158" width="800" height="62" rx="10" fill="#18202b" stroke="#a99bf2" stroke-width="1.5"/>
+<text x="66" y="197" font-size="22" fill="#a99bf2" text-anchor="start" font-weight="700">5</text>
+<text x="104" y="196" font-size="21" fill="#ece7dc" text-anchor="start" font-weight="600">Concepts</text>
+<text x="262" y="196" font-size="19" fill="#9aa5b1" text-anchor="start" font-weight="400">the vocabulary: terms, teams, topics</text>
+<rect x="40" y="234" width="800" height="62" rx="10" fill="#18202b" stroke="#5fcab9" stroke-width="1.5"/>
+<text x="66" y="273" font-size="22" fill="#5fcab9" text-anchor="start" font-weight="700">4</text>
+<text x="104" y="272" font-size="21" fill="#ece7dc" text-anchor="start" font-weight="600">Records</text>
+<text x="262" y="272" font-size="19" fill="#9aa5b1" text-anchor="start" font-weight="400">decisions, risks, lessons, and how they connect</text>
+<rect x="40" y="310" width="800" height="62" rx="10" fill="#18202b" stroke="#5fcab9" stroke-width="1.5"/>
+<text x="66" y="349" font-size="22" fill="#5fcab9" text-anchor="start" font-weight="700">3</text>
+<text x="104" y="348" font-size="21" fill="#ece7dc" text-anchor="start" font-weight="600">Statements</text>
+<text x="262" y="348" font-size="19" fill="#9aa5b1" text-anchor="start" font-weight="400">who said what, when, and what replaced it</text>
+<rect x="40" y="386" width="800" height="62" rx="10" fill="#18202b" stroke="#f0b35b" stroke-width="1.5"/>
+<text x="66" y="425" font-size="22" fill="#f0b35b" text-anchor="start" font-weight="700">2</text>
+<text x="104" y="424" font-size="21" fill="#ece7dc" text-anchor="start" font-weight="600">Passages</text>
+<text x="262" y="424" font-size="19" fill="#9aa5b1" text-anchor="start" font-weight="400">numbered pieces of the original</text>
+<rect x="40" y="462" width="800" height="62" rx="10" fill="#18202b" stroke="#f0b35b" stroke-width="1.5"/>
+<text x="66" y="501" font-size="22" fill="#f0b35b" text-anchor="start" font-weight="700">1</text>
+<text x="104" y="500" font-size="21" fill="#ece7dc" text-anchor="start" font-weight="600">Source</text>
+<text x="262" y="500" font-size="19" fill="#9aa5b1" text-anchor="start" font-weight="400">the original, exactly as it arrived</text>
+<path d="M900 95L900 510" fill="none" stroke="#f0b35b" stroke-width="2.5"/>
+<path d="M900 519l-6 -11h12z" fill="#f0b35b"/>
+<text transform="translate(934 300) rotate(90)" font-size="18" fill="#f0b35b" text-anchor="middle">traceable to the source</text>
+</svg>

@@ -1,5 +1,7 @@
 # Why the Brain lost where it lost: first diagnosis of track3-2026-12-20
 
+**Superseded in part by the root cause analysis of 22 December 2026 (not published yet).** The losing categories and the give-up behaviour were right. The cause was not the marker-only records or the gap wording: the evidence passage was simply not in the first search results.
+
 21 December 2026. A first, quick diagnosis of the result in [results-track3-2026-12-20.md](results-track3-2026-12-20.md), made before the full root cause analysis (D-073). Aggregates only: no question, answer or key text appears here. The counts were computed in memory from the encrypted run details.
 
 ## What was measured
