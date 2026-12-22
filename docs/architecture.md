@@ -37,7 +37,9 @@ Status marks, as of December 2026:
 
 ## 2. The whole system
 
-![The whole system from top to bottom: sources, intake, the gatekeeper, the canonical store, everything rebuilt from the store, AI helpers, and people and tools. Proposals and approvals from helpers, people and tools go back through the gatekeeper.](images/architecture.svg)
+![How The Brain works. Sources pass through four intake steps to the gatekeeper, the only part that can change the store. Search, links, a website, a wiki and trusted numbers are made from the store. AI helpers, people and tools use them, and their suggested changes and approvals go back to the gatekeeper.](images/architecture.svg)
+
+This is the full design. Not all of it is built yet: the sections below say what works today.
 
 The shape to notice is that **everything that changes knowledge ends at the gatekeeper**. No AI helper, person or tool writes to the store directly.
 

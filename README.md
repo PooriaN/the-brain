@@ -59,7 +59,9 @@ Each promise, with the problem it solves and what it is worth, is in [The soluti
 
 ## Solution design and architecture
 
-![The whole system from top to bottom: sources, intake, the gatekeeper, the canonical store, everything rebuilt from the store, AI helpers, and people and tools. Proposals and approvals from helpers, people and tools go back through the gatekeeper. Each part is marked built, partly built or planned.](docs/images/architecture.svg)
+![How The Brain works. Sources pass through four intake steps to the gatekeeper, the only part that can change the store. Search, links, a website, a wiki and trusted numbers are made from the store. AI helpers, people and tools use them, and their suggested changes and approvals go back to the gatekeeper.](docs/images/architecture.svg)
+
+This is the full design. Not all of it is built yet: [Where it stands](#where-it-stands) says what works today.
 
 ### Six layers, from evidence to answers
 
